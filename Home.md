@@ -1,2 +1,1 @@
 ### Welcome to the Totum2SKR Guide on converting a FABtotum to use a different mainboard
-***In this case a SKR Mini E3 V2 will be used as the final board but for testing and getting everything correct a Creality V4.2.2 will be used***
